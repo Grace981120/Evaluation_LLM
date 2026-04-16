@@ -1,0 +1,21 @@
+backend/.venv/
+backend/data/
+backend/**/__pycache__/
+*.pyc
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+.env
+frontend/.env.development.local
+
+# Cursor / 本地 Agent 与技能锁（与业务代码无关）
+.agents/
+skills-lock.json
+
+# Remotion：依赖与渲染产物（不上传生成视频）
+remotion-video/node_modules/
+remotion-video/out/
+remotion-video/.remotion/
+*.mp4
+*.mov
+*.webm
